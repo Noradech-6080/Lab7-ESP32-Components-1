@@ -1,0 +1,114 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\User\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p socket://localhost:5555 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\LAB7-Topic\Lab7-ESP32-Components-1\lab7-1_Managed_Local_Component\build\lab7-1.elf C:\LAB7-Topic\Lab7-ESP32-Components-1\lab7-1_Managed_Local_Component\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\User\esp\v5.5.1\esp-idf\tools\idf.py'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (792) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (794) boot: compile time Oct 28 2025 01:46:22[0m
+[0;32mI (795) boot: Multicore bootloader[0m
+[0;32mI (893) boot: chip revision: v3.0[0m
+[0;32mI (898) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (899) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (900) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (922) boot: Enabling RNG early entropy source...[0m
+[0;32mI (948) boot: Partition Table:[0m
+[0;32mI (948) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (949) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (951) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (952) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (966) boot: End of partition table[0m
+[0;32mI (1062) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=09d08h ( 40200) map[0m
+[0;32mI (1172) esp_image: segment 1: paddr=00019d30 vaddr=3ffb0000 size=023d8h (  9176) load[0m
+[0;32mI (1213) esp_image: segment 2: paddr=0001c110 vaddr=40080000 size=03f08h ( 16136) load[0m
+[0;32mI (1264) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=13760h ( 79712) map[0m
+[0;32mI (1326) esp_image: segment 4: paddr=00033788 vaddr=40083f08 size=090f0h ( 37104) load[0m
+[0;32mI (1380) esp_image: segment 5: paddr=0003c880 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (1542) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (1543) boot: Disabling RNG early entropy source...[0m
+[0;32mI (1585) cpu_start: Multicore app[0m
+[0;32mI (2838) cpu_start: Pro cpu start user code[0m
+[0;32mI (2841) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (2842) app_init: Application information:[0m
+[0;32mI (2843) app_init: Project name:     lab7-1[0m
+[0;32mI (2844) app_init: App version:      1[0m
+[0;32mI (2844) app_init: Compile time:     Oct 28 2025 01:46:11[0m
+[0;32mI (2846) app_init: ELF file SHA256:  4bac0b718...[0m
+[0;32mI (2846) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (2847) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (2848) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (2850) efuse_init: Chip rev:         v3.0[0m
+[0;32mI (2853) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (2856) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (2857) heap_init: At 3FFB2CA8 len 0002D358 (180 KiB): DRAM[0m
+[0;32mI (2858) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (2859) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (2860) heap_init: At 4008CFF8 len 00013008 (76 KiB): IRAM[0m
+[0;32mI (2957) spi_flash: detected chip: winbond[0m
+[0;32mI (2973) spi_flash: flash io: dio[0m
+[0;32mI (3007) main_task: Started on CPU0[0m
+[0;32mI (3027) main_task: Calling app_main()[0m
+[0;32mI (3027) LAB7-CHALLENGE: 🚀 Lab 7-1 Challenge: Sensor and Display Demo[0m
+[0;32mI (3037) SENSOR: 🔧 Sensor initialized from file: C:/LAB7-Topic/Lab7-ESP32-Components-1/components/Sensors/sensor.c, line: 12[0m
+[0;32mI (3037) SENSOR: 📡 Sensor module ready for operation[0m
+[0;32mI (3037) DISPLAY: 🖥️  Display initialized[0m
+[0;32mI (3037) SENSOR: 🌡️  Temperature read: 28.1°C[0m
+[0;32mI (3057) SENSOR: 💧 Humidity read: 69.3%[0m
+[0;32mI (3057) DISPLAY: ┌──────────────────┐[0m
+[0;32mI (3057) DISPLAY: │   SENSOR DATA    │[0m
+[0;32mI (3057) DISPLAY: ├──────────────────┤[0m
+[0;32mI (3057) DISPLAY: │ Temp:  28.10°C │[0m
+[0;32mI (3067) DISPLAY: │ Humi:  69.30%  │[0m
+[0;32mI (3067) DISPLAY: └──────────────────┘[0m
+[0;32mI (3067) LAB7-CHALLENGE: ----------------------------[0m
+[0;32mI (6067) SENSOR: 🌡️  Temperature read: 26.8°C[0m
+[0;32mI (6067) SENSOR: 💧 Humidity read: 61.7%[0m
+[0;32mI (6067) DISPLAY: ┌──────────────────┐[0m
+[0;32mI (6067) DISPLAY: │   SENSOR DATA    │[0m
+[0;32mI (6067) DISPLAY: ├──────────────────┤[0m
+[0;32mI (6067) DISPLAY: │ Temp:  26.80°C │[0m
+[0;32mI (6067) DISPLAY: │ Humi:  61.70%  │[0m
+[0;32mI (6067) DISPLAY: └──────────────────┘[0m
+[0;32mI (6067) LAB7-CHALLENGE: ----------------------------[0m
+[0;32mI (9077) SENSOR: 🌡️  Temperature read: 31.3°C[0m
+[0;32mI (9077) SENSOR: 💧 Humidity read: 83.4%[0m
+[0;32mI (9077) DISPLAY: ┌──────────────────┐[0m
+[0;32mI (9077) DISPLAY: │   SENSOR DATA    │[0m
+[0;32mI (9077) DISPLAY: ├──────────────────┤[0m
+[0;32mI (9077) DISPLAY: │ Temp:  31.30°C │[0m
+[0;32mI (9077) DISPLAY: │ Humi:  83.40%  │[0m
+[0;32mI (9077) DISPLAY: └──────────────────┘[0m
+[0;32mI (9077) LAB7-CHALLENGE: ----------------------------[0m
+[0;32mI (12077) SENSOR: 🌡️  Temperature read: 34.6°C[0m
+[0;32mI (12077) SENSOR: 💧 Humidity read: 93.4%[0m
+[0;32mI (12077) DISPLAY: ┌──────────────────┐[0m
+[0;32mI (12077) DISPLAY: │   SENSOR DATA    │[0m
+[0;32mI (12077) DISPLAY: ├──────────────────┤[0m
+[0;32mI (12077) DISPLAY: │ Temp:  34.60°C │[0m
+[0;32mI (12077) DISPLAY: │ Humi:  93.40%  │[0m
+[0;32mI (12077) DISPLAY: └──────────────────┘[0m
+[0;32mI (12077) LAB7-CHALLENGE: ----------------------------[0m
+[0;32mI (15087) SENSOR: 🌡️  Temperature read: 26.2°C[0m
+[0;32mI (15087) SENSOR: 💧 Humidity read: 73.2%[0m
+[0;32mI (15087) DISPLAY: ┌──────────────────┐[0m
+[0;32mI (15087) DISPLAY: │   SENSOR DATA    │[0m
+[0;32mI (15087) DISPLAY: ├──────────────────┤[0m
+[0;32mI (15087) DISPLAY: │ Temp:  26.20°C │[0m
+[0;32mI (15087) DISPLAY: │ Humi:  73.20%  │[0m
+[0;32mI (15097) DISPLAY: └──────────────────┘[0m
+[0;32mI (15097) LAB7-CHALLENGE: ----------------------------[0m
+[0;32mI (18097) SENSOR: 🌡️  Temperature read: 34.4°C[0m
+[0;32mI (18097) SENSOR: 💧 Humidity read: 89.6%[0m
+[0;32mI (18097) DISPLAY: ┌──────────────────┐[0m
+[0;32mI (18097) DISPLAY: │   SENSOR DATA    │[0m
+[0;32mI (18097) DISPLAY: ├──────────────────┤[0m
+[0;32mI (18097) DISPLAY: │ Temp:  34.40°C │[0m
+[0;32mI (18097) DISPLAY: │ Humi:  89.60%  │[0m
+[0;32mI (18097) DISPLAY: └──────────────────┘[0m
+[0;32mI (18107) LAB7-CHALLENGE: ----------------------------[0m

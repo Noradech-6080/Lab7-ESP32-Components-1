@@ -1,0 +1,1 @@
+![Lab7-2.1](image.png)
