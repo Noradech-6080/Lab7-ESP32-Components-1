@@ -1,1 +1,1 @@
-![Lab7-1](image.png)
+![Lab7-1.1](image.png)
